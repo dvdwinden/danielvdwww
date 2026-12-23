@@ -62,15 +62,19 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-eleventy-
 
-      # Separate cache for processed images 
+      # Separate cache for processed images. The key has to change whenever an
+      # image does, or the cache is never saved again and every later build
+      # restores the old renditions. hashFiles has no brace expansion: a
+      # `*.{jpg,png}` pattern matches nothing and hashes to an empty string.
       - name: Cache processed images
+        id: cache-images
         uses: actions/cache@v4
         with:
           path: |
             _site/assets
-          key: ${{ runner.os }}-images-v3-${{ hashFiles('src/assets/**/*.{jpg,jpeg,png,webp,avif,JPG,PNG}') }}-${{ hashFiles('.eleventy.js') }}
+          key: ${{ runner.os }}-images-v4-${{ hashFiles('src/assets/**') }}-${{ hashFiles('.eleventy.js') }}
           restore-keys: |
-            ${{ runner.os }}-images-v3-
+            ${{ runner.os }}-images-v4-
 
       - name: Install dependencies
         run: npm ci
@@ -112,6 +116,13 @@ jobs:
           # so, and let the heartbeat stay cheap.
           if [ "${{ github.event_name }}" = "schedule" ]; then
             CHANGED_IMAGES=""
+          fi
+
+          # With no image cache to restore, the renditions in _site come from the
+          # Eleventy cache and may be out of date. Rebuild them all, so that what
+          # gets saved under the new key is right.
+          if [ -z "${{ steps.cache-images.outputs.cache-matched-key }}" ]; then
+            CHANGED_IMAGES="full_build"
           fi
 
           # Check if images have changed
