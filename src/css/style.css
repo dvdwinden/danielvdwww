@@ -1417,8 +1417,11 @@ ul.list-none {
     color: theme("colors.hover");
 }
 
+/* The line height matches the link's: the prose 1.5 this would inherit makes a
+   starred title's line taller than one without a star. */
 .book-item .flex.items-baseline.gap-2 {
     display: block;
+    line-height: 1.2;
 }
 
 /* Work section */
