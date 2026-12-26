@@ -5,16 +5,16 @@ date: 2026-06-24T15:17:10+02:00
 tags: [design, branding]
 external_url: https://arun.is/blog/jr-logo/?ref=daniel.pizza
 bodyClass: bg-green
-description: Arun Venkatesan on how the visual identity of Japan's railways stayed one while splitting apart.
+description: Arun Venkatesan on how the visual identity of Japan’s railways stayed one while splitting apart.
 image:
   src: /assets/links/japan-railways.jpg
-  alt: "How Japan's railways stayed one while splitting apart"
-  title: "How Japan's railways stayed one while splitting apart"
+  alt: "How Japan’s railways stayed one while splitting apart"
+  title: "How Japan’s railways stayed one while splitting apart"
 ---
 
 <h1><a href="{{ external_url }}">{{ title }}</a></h1>
 
-{% retinaImage "src/assets/links/japan-railways.jpg", "How Japan's railways stayed one while splitting apart" %}
+{% retinaImage "src/assets/links/japan-railways.jpg", "How Japan’s railways stayed one while splitting apart" %}
 
 [Arun Venkatesan](https://arun.is/?ref=daniel.pizza) outlines how Japan’s railway companies all carry one logo across thousands of vehicles, maintaining a distinct, shared visual identity for what is actually eight different organisations. 
 

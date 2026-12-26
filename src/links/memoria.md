@@ -1,6 +1,6 @@
 ---
 layout: narrow.njk
-title: "Seeing The World Through Film And 'Memoria'"
+title: "Seeing The World Through Film And ‘Memoria’"
 date: 2023-02-01
 tags: [cinema]
 external_url: https://www.kodak.com/en/motion/blog-post/memoria?ref=daniel.pizza

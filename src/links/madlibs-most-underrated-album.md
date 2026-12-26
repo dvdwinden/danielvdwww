@@ -21,4 +21,4 @@ bodyClass: bg-green
   </iframe>
 </div>
 
-A lovely deep dive into Madlib’s "Sound Ancestors", a highly underrated album, in which the creator identifies a parallel between the combination of Madlib/Four Tet and Miles Davis/Teo Macero.
+A lovely deep dive into Madlib’s “Sound Ancestors”, a highly underrated album, in which the creator identifies a parallel between the combination of Madlib/Four Tet and Miles Davis/Teo Macero.

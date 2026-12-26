@@ -10,4 +10,4 @@ bodyClass: bg-green
 
 {% retinaImage "src/assets/links/collecting.webp", "Kyle Chayka" %}
 
-Fascinating essay on how digital platforms (like iTunes, Spotify and the like) have killed "collecting" as a hobby. 
+Fascinating essay on how digital platforms (like iTunes, Spotify and the like) have killed “collecting” as a hobby. 

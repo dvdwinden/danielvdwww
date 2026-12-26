@@ -13,4 +13,4 @@ bodyClass: bg-green
 
 Drawing comparisons to the late Joan Didion, Gopnik outlines why Ernaux’s win of the Nobel Prize in Literature signifies an importance of memoir as a genre in times of Twitter and TikTok. I have not read enough of Ernaux’s work and am therefore in what he describes as the second camp, but The Years was one of my favourite books read in 2021. Time to head to the book store once more.
 
-"Her ascension marks a recognition that memoir, in all its many faces and poses—direct, self-critical, rueful and comic, engagé and not—is perhaps the leading genre of our time, as much as the novel was for the first half of the twentieth century."
+“Her ascension marks a recognition that memoir, in all its many faces and poses—direct, self-critical, rueful and comic, engagé and not—is perhaps the leading genre of our time, as much as the novel was for the first half of the twentieth century.”

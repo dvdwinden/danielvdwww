@@ -9,4 +9,4 @@ bodyClass: bg-green
 
 <h1><a href="{{ external_url }}">{{ title }}</a></h1>
 
-In response to a recent post by Elle Griffin ("[No one buys books](https://www.elysian.press/p/no-one-buys-books?ref=daniel.pizza)"), Lincoln Michel decides a more positive take is needed.
+In response to a recent post by Elle Griffin (“[No one buys books](https://www.elysian.press/p/no-one-buys-books?ref=daniel.pizza)”), Lincoln Michel decides a more positive take is needed.
