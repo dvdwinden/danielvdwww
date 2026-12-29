@@ -25,6 +25,6 @@ The _Special Operations_ team at McLaren restored the McLaren M6GT, a car design
   </figcaption>
 </figure>
 
-> This was never going to be a simple rebuild. We took it as an act of custodianship, with an immense responsibility to stay true to the original vision. The goal wasn’t merely to imitate the M6GT, but to bring it back. Honestly. Faithfully. With the same obsession that Bruce channelled into the original.
+> This was never going to be a simple rebuild. We took it as an act of custodianship, with an immense responsibility to stay true to the original vision. The goal wasn’t merely to imitate the M6GT, but to bring it back. Honestly. Faithfully. With the&nbsp;same obsession that Bruce channelled into the original.
 
 There’s a short video of it [on YouTube](https://www.youtube.com/watch?v=0CXz5u6vaRA), too. Gorgeous machinery.

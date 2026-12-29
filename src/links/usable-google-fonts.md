@@ -9,6 +9,6 @@ external_url: https://www.figma.com/design/lWrI14bRsS1axkjXRNG442/Usable-Google-
 
 {% retinaImage "src/assets/links/usable-google-fonts.jpg", "Usable Google Fonts" %}
 
-Mike of [Smith & Diction](https://smith-diction.com/?ref=daniel.pizza "Smith & Diction") put together this useful resource, in the form of a Figma file, for picking... well, ... usable Google fonts. Take your pick! 
+Mike of [Smith & Diction](https://smith-diction.com/?ref=daniel.pizza "Smith & Diction") put together this useful resource, in the form of a Figma file, for picking... well, ... usable Google fonts. Take your&nbsp;pick! 
 
 Thanks for sharing, [Cameron](https://fictivecameron.com/?ref=daniel.pizza "Cameron Koczon").

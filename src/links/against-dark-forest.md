@@ -9,4 +9,4 @@ bodyClass: bg-green
 
 <h1><a href="{{ external_url }}">{{ title }}</a></h1>
 
-Erin Kissane writes about online spaces and what makes them unbearable and joyful. The post is under her _wreckage/salvage_ moniker, a “tiny studio and display case for small research projects and long-form explorations.”
+Erin Kissane writes about online spaces and what makes them unbearable and joyful. The post is under her _wreckage/salvage_ moniker, a “tiny studio and display case for&nbsp;small research projects and long-form explorations.”

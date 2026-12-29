@@ -22,4 +22,4 @@ description: "The 1979 BBC documentary that introduced Fred Dibnah, the Bolton s
   </iframe>
 </div>
 
-Good old Fred. Well worth fifty minutes of your time.
+Good old Fred. Well worth fifty minutes of&nbsp;your time.

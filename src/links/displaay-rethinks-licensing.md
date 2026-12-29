@@ -14,7 +14,7 @@ external_url: https://the-brandidentity.com/typeface/displaay-rethinks-licensing
   </figcaption>
 </figure>
 
-Over on [The Brand Identity](https://the-brandidentity.com/typeface/displaay-rethinks-licensing-with-its-new-website-and-serrif-typeface?ref=daniel.pizza), Daniel Quisek explains how the Prague-based type foundry [Displaay](https://displaay.net/?ref=daniel.pizza) has overhauled its licensing and reimagined its website. 
+Over on [The Brand Identity](https://the-brandidentity.com/typeface/displaay-rethinks-licensing-with-its-new-website-and-serrif-typeface?ref=daniel.pizza), Daniel Quisek explains how the&nbsp;Prague-based type foundry [Displaay](https://displaay.net/?ref=daniel.pizza) has overhauled its licensing and reimagined its website. 
 
 > The new licensing model strips away the usual complexity. Instead of tracking device counts, managing web traffic metrics, or navigating tiered user structures, it comes down to one question: how many people work at the company? That’s it.
 

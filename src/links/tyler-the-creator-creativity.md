@@ -25,4 +25,4 @@ bodyClass: bg-green
 
 I loved how he mentioned the shift he noticed in how people perceived him, once he put _“all songs written, produced and arranged by Tyler Okonma”_ on his album covers. It feels like his creative output has been unmatched since then. 
 
-How he created, marketed and released his latest album [_Don’t Tap The Glass_](https://www.donttaptheglass.com/?ref=daniel.pizza "Don’t Tap The Glass")—while on a worldwide tour of over 100 shows—is a testament to that.
+How he created, marketed and released his latest album [_Don’t Tap The Glass_](https://www.donttaptheglass.com/?ref=daniel.pizza "Don’t Tap The Glass")—while on a&nbsp;worldwide tour of&nbsp;over 100&nbsp;shows—is a&nbsp;testament to that.

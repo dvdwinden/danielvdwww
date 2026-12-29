@@ -21,4 +21,4 @@ bodyClass: bg-green
   </iframe>
 </div>
 
-[A lifetime spent protecting Yellowstone National Park](https://www.youtube.com/watch?v=9OwLLNPRbUw). Steven Fuller is a winter caretaker of the park, and has lived there for the past fifty years, hunkering down in a remote mountain cabin, and raising his children there, too—a most idyllic upbringing.
+[A lifetime spent protecting Yellowstone National Park](https://www.youtube.com/watch?v=9OwLLNPRbUw). Steven Fuller is a winter caretaker of the park, and has lived there for&nbsp;the past fifty years, hunkering down in a remote mountain cabin, and raising his children there, too—a most idyllic upbringing.

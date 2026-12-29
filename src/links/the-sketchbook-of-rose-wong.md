@@ -16,7 +16,7 @@ external_url: https://www.rosewongart.com/sketchbook/?ref=daniel.pizza
 
 My friend [Ilse](https://ilseweisfelt.com/?ref=daniel.pizza "Ilse Weisfelt’s website"), an illustrator herself—for whom I’m designing a new website—pointed me to the [sketchbook of Rose Wong](https://www.rosewongart.com/sketchbook/?ref=daniel.pizza). A beautiful collection of photos of her sketchbooks, full of (fineliner?) drawings. 
 
-I just wish I could enlarge them to admire them more closely.
+I just wish I could enlarge them to&nbsp;admire them more closely.
 
 
 

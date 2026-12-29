@@ -10,8 +10,8 @@ description: "Paul Starr, a translator of nearly twenty years, on AI, expertise,
 
 <h1><a href="{{ external_url }}">{{ title }}</a></h1>
 
-> At least as valuable to me as the skill itself is the appreciation it’s given me for skill in general. In becoming an expert at this one thing, I have an intuition for what expertise means for anything humans do, and that the only way to attain it is with long hours spent attending to the work at the limit of one’s ability.
+> At least as valuable to me as the skill itself is the appreciation it’s given me for skill in general. In becoming an&nbsp;expert at this one thing, I have an intuition for what expertise means for anything humans do, and that the only way to attain it is with long hours spent attending to the work at the limit of one’s ability.
 
 [Paul Starr](https://disk.horse/about/?ref=daniel.pizza "About Disk Horse"), a translator of nearly twenty years, writes on what AI means for his craft. The value of translation, for him, lies in the attention someone gave it.
 
-It’s something I’ve been grappling with myself, and I’ve been meaning to write about what the machines make us lose along the way. Paul does a phenomenal job of putting his finger on something that elusive.
+It’s something I’ve been grappling with myself, and I’ve been meaning to&nbsp;write about what the&nbsp;machines make us lose along the way. Paul does a phenomenal job of&nbsp;putting his finger on something that elusive.

@@ -9,7 +9,7 @@ external_url: https://www.mcsweeneys.net/articles/the-em-dash-responds-to-the-ai
 
 They hardly ever miss at McSweeney’s. 
 
-> I would like to address the recent slander circulating on social media, in editorial Slack channels, and in the margins of otherwise decent Substack newsletters. Specifically, the baseless, libelous accusation that my usage is a telltale sign of artificial intelligence.
+> I would like to address the recent slander circulating on social media, in editorial Slack channels, and in the margins of otherwise decent Substack newsletters. Specifically, the&nbsp;baseless, libelous accusation that my usage is a telltale sign of artificial intelligence.
 > 
 > Listen here, my good bitch.
 

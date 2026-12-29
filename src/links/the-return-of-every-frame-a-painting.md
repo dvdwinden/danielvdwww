@@ -18,6 +18,6 @@ image:
   {% retinaImage "src/assets/links/every-frame-frame-in-focus.png", "A strip of black-and-white film with “Frame in Focus” and a handwritten “Nov. 2026” in the middle frame" %}
 </figure>
 
-> Now, on the cusp of 2027, we’ve decided to build something new that encapsulates everything we’ve done in the past & what we’re trying to do in the future. We’re calling it, very simply, Every Frame.
+> Now, on the cusp of 2027, we’ve decided to&nbsp;build something new that encapsulates everything we’ve done in the past & what we’re trying to do in the future. We’re calling it, very simply, Every Frame.
 
 Taylor and Tony, of everyone’s favourite YouTube channel on cinema called [_Every Frame a Painting_](https://www.youtube.com/@everyframeapainting "Every Frame a Painting on YouTube")—where they published a series of video essays—are back. Subscribed!

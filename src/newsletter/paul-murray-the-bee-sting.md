@@ -10,4 +10,4 @@ image:
   title: "Paul Murray – The Bee Sting (2023)"
 ---
 
-In his tragicomic fourth novel, Paul Murray unravels a small-town Irish family in the aftermath of the 2008 financial crash. <a href="{{ external_url }}" title="Read my recommendation for The Bee Sting by Paul Murray" rel="external" target="_blank">Continue reading</a> →
+In his tragicomic fourth novel, Paul Murray unravels a small-town Irish family in the&nbsp;aftermath of the 2008 financial crash. <a href="{{ external_url }}" title="Read my recommendation for The Bee Sting by Paul Murray" rel="external" target="_blank">Continue reading</a> →

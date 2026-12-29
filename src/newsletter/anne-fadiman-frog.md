@@ -10,4 +10,4 @@ image:
   title: "Anne Fadiman – Frog and Other Essays (2026)"
 ---
 
-A frog in the freezer, an immortal printer, and a new Yiddish word for Zoom fatigue: on Anne Fadiman’s latest collection. <a href="{{ external_url }}" title="Read my recommendation for Frog and Other Essays by Anne Fadiman" rel="external" target="_blank">Continue reading</a> →
+A frog in the freezer, an immortal printer, and a&nbsp;new Yiddish word for Zoom fatigue: on Anne Fadiman’s latest collection. <a href="{{ external_url }}" title="Read my recommendation for Frog and Other Essays by Anne Fadiman" rel="external" target="_blank">Continue reading</a> →

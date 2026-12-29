@@ -9,7 +9,7 @@ bodyClass: bg-blue
 
 <span class="font-sans text-sm font-medium uppercase tracking-widest text-black/50 dark:text-white/50">Last updated: October 2026</span>
 
-The people I appreciate, and the websites they keep. Friends or collaborators; some I’ve worked with briefly, others for years.
+The people I appreciate, and the websites they keep. Friends or collaborators; some I’ve worked with briefly, others for&nbsp;years.
 
 <ul class="friends-index">
 <li><a href="https://a-antonov.com/?ref=daniel.pizza" target="_blank" rel="external" title="Alexander Antonov">Alexander Antonov</a></li>

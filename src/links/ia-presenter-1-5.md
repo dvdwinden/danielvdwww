@@ -16,7 +16,7 @@ external_url: https://ia.net/topics/a-presentation-app-that-works-on-your-phone?
 
 [iA Writer](https://ia.net/writer?ref=daniel.pizza "iA Writer") has been my go-to writing app on Mac and iOS for over a decade, but I’ve never properly gotten stuck into [iA Presenter](https://ia.net/presenter?ref=daniel.pizza "iA Presenter"). Its release coincided with my role shifting, and having to create fewer presentations as a result.
 
-They’ve now released [version 1.5](https://ia.net/topics/a-presentation-app-that-works-on-your-phone?ref=daniel.pizza "The release note for version 1.5 of iA Presenter") of their app, which has seen them strip away even more of its features to benefit the primary workflow, and I can really get behind their reasoning.
+They’ve now released [version 1.5](https://ia.net/topics/a-presentation-app-that-works-on-your-phone?ref=daniel.pizza "The release note for version 1.5 of iA Presenter") of their app, which has seen them strip away even more of its features to benefit the primary workflow, and I&nbsp;can really get behind their reasoning.
 
 > PowerPoint and similar apps start by letting you pick a design. Making your presentation look good right away sounds helpful. But in practice, it distracts. It shifts your attention to how the slides look instead of what you want to say. 
 > &nbsp;

@@ -21,7 +21,7 @@ bodyClass: bg-green
   </iframe>
 </div>
 
-> Your mind wants to move, and the best thing a work of art can do is take your mind with it, moving somewhere you never expected to move.
+> Your mind wants to move, and the best thing a&nbsp;work of art can do is take your mind with it, moving somewhere you never expected to move.
 
-Anne Carson, [interviewed at the Louisiana Literature festival](https://www.youtube.com/watch?v=ksH3FIs0eJs) in 2024. I watched it last year, and the conversation keeps resurfacing in my brain. An enigma.
+Anne Carson, [interviewed at the&nbsp;Louisiana Literature festival](https://www.youtube.com/watch?v=ksH3FIs0eJs) in 2024. I watched it last year, and the conversation keeps resurfacing in my brain. An enigma.
 

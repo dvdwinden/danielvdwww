@@ -21,4 +21,4 @@ bodyClass: bg-green
   </iframe>
 </div>
 
-A kid introduces his professor, a poet, to Kendrick Lamar. The professor, expertly spinning his pencil, impressively [sinks his teeth into Kendrick’s lyric](https://youtu.be/q5dqCeNEIFU?is=i7S9sKo0g47XVMJ-), from across a few albums, and—admiringly—lays out the poetic nature of his work.
+A kid introduces his professor, a poet, to Kendrick Lamar. The professor, expertly spinning his pencil, impressively [sinks his teeth into Kendrick’s lyric](https://youtu.be/q5dqCeNEIFU?is=i7S9sKo0g47XVMJ-), from&nbsp;across a&nbsp;few albums, and—admiringly—lays out the poetic nature of his work.

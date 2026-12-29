@@ -11,7 +11,7 @@ external_url: https://11-11.studio/work/the-quietus/?ref=daniel.pizza
   {% retinaImage "src/assets/links/the-quietus01.avif", "The revamped The Quietus, on mobile" %}
 </figure>
 
-Earlier this year I noticed [_The Quietus_](https://thequietus.com/?ref=daniel.pizza "The Quietus: Culture Countered") got revamped, and I’ve been reading their work much more since then. The glow-up was done by [11:11](https://11-11.studio?ref=daniel.pizza "11:11, design studio"), who took on the branding, design and development work. 
+Earlier this year I noticed [_The Quietus_](https://thequietus.com/?ref=daniel.pizza "The Quietus: Culture Countered") got revamped, and I’ve been reading their work much more since then. The&nbsp;glow-up was done by [11:11](https://11-11.studio?ref=daniel.pizza "11:11, design studio"), who took on the branding, design and development work. 
 
 <figure>
   {% retinaImage "src/assets/links/the-quietus03.avif", "The revamped The Quietus" %}
@@ -23,4 +23,4 @@ Earlier this year I noticed [_The Quietus_](https://thequietus.com/?ref=daniel.p
   </figcaption>
 </figure>
 
-I appreciate the tactile nature of the work; the combination of the typography and illustrations makes the site feel ‘reader-first’, if that makes sense—as opposed to most similar sites, where the writing is buried beneath a pile of ads, waiting to be excavated.
+I appreciate the tactile nature of the&nbsp;work; the combination of the typography and illustrations makes the site feel ‘reader-first’, if that makes sense—as opposed to most similar sites, where the writing is buried beneath a&nbsp;pile of ads, waiting to be excavated.

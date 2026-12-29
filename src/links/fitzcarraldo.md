@@ -11,4 +11,4 @@ bodyClass: bg-green
 
 {% retinaImage "src/assets/links/fitzcarraldo.webp", "Photo by Kalpesh Lathigra" %}
 
-Three of Fitzcarraldo’s authors have been awarded the Nobel Prize in Literature, and they have not been in business for even 10 years. _The New York Times_ published a profile on the publishing house. Trying to account for the Nobel success, Testard [the founder of Fitzcarraldo] said that his taste just happened to align with “a bunch of older bourgeois Swedish people.” Delightful!
+Three of Fitzcarraldo’s authors have been awarded the&nbsp;Nobel Prize in Literature, and they have not been in business for even 10&nbsp;years. _The&nbsp;New York Times_ published a profile on the publishing house. Trying to&nbsp;account for the&nbsp;Nobel success, Testard [the founder of Fitzcarraldo] said that his taste just happened to&nbsp;align with “a bunch of&nbsp;older bourgeois Swedish people.” Delightful!

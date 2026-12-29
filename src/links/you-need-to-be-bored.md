@@ -21,4 +21,4 @@ bodyClass: bg-green
   </iframe>
 </div>
 
-Arthur C. Brooks, a Harvard professor, [explains why boredom helps you be more creative, and less depressed](https://youtu.be/orQKfIXMiA8?si=jMZUZ734MLBsxp1M "You Need to Be Bored, a video on YouTube"). I feel like this is common knowledge, but it seems like we—as humans—are less and less capable of allowing boredom into our lives. This video was a helpful reminder of why doing so is a good thing.
+Arthur C. Brooks, a Harvard professor, [explains why boredom helps you be more creative, and less depressed](https://youtu.be/orQKfIXMiA8?si=jMZUZ734MLBsxp1M "You Need to Be Bored, a video on YouTube"). I&nbsp;feel like this is common knowledge, but it seems like we—as humans—are less and less capable of allowing boredom into our lives. This video was a helpful reminder of why doing so is a&nbsp;good thing.

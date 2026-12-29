@@ -22,8 +22,8 @@ description: "The British Museum’s three-part series on the mind-boggling logi
   </iframe>
 </div>
 
-The logistics of bringing the Bayeux Tapestry from France to England are mind-boggling. From the custom systems built to transport it, to the choreography of unspooling it, to the mechanics of its 70-metre display case: every part of this three-part series by the British Museum is magnificent.
+The logistics of bringing the Bayeux Tapestry from France to&nbsp;England are mind-boggling. From the custom systems built to&nbsp;transport it, to&nbsp;the choreography of unspooling it, to&nbsp;the mechanics of its 70-metre display case: every part of this three-part series by the British Museum is magnificent.
 
 The massive team of passionate, knowledgeable people had me close to tears. Seeing anyone care this much about art, and about keeping it safe, is very moving.
 
-Once you’ve watched the first episode, continue with [episode two](https://www.youtube.com/watch?v=Aj32TtMONPU&ref=daniel.pizza "The Bayeux Tapestry’s secret journey to London"), on its secret journey to London, and [episode three](https://www.youtube.com/watch?v=CtKdcs1_hWo&ref=daniel.pizza "Installing the Bayeux Tapestry completely straight for the first time"), on installing the tapestry completely straight for the first time.
+Once you’ve watched the first episode, continue with&nbsp;[episode two](https://www.youtube.com/watch?v=Aj32TtMONPU&ref=daniel.pizza "The Bayeux Tapestry’s secret journey to London"), on its secret journey to London, and [episode three](https://www.youtube.com/watch?v=CtKdcs1_hWo&ref=daniel.pizza "Installing the Bayeux Tapestry completely straight for the first time"), on installing the tapestry completely straight for the first time.

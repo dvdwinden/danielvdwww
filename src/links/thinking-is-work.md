@@ -9,4 +9,4 @@ bodyClass: bg-green
 
 <h1><a href="{{ external_url }}">{{ title }}</a></h1>
 
-“It is entirely reasonable to set a schedule so that in 24 hours, 8 hours are spent sleeping, 8 hours are spent working, and 8 hours are spent living. Any work that can’t be achieved in 8 hours can—must—wait until the next day.”
+“It is entirely reasonable to set a schedule so that in 24&nbsp;hours, 8 hours are spent sleeping, 8 hours are spent working, and 8&nbsp;hours are spent living. Any work that can’t be achieved in 8&nbsp;hours can—must—wait until the next day.”

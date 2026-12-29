@@ -10,4 +10,4 @@ image:
   title: "Elisa Gabbert – Any Person Is the Only Self (2024)"
 ---
 
-A generous collection of essays on reading, writing, and the quiet pleasures of literary life. <a href="{{ external_url }}" title="Read my recommendation for Any Person Is the Only Self, by Elisa Gabbert" rel="external" target="_blank">Continue reading</a> →
+A generous collection of essays on reading, writing, and the&nbsp;quiet pleasures of literary life. <a href="{{ external_url }}" title="Read my recommendation for Any Person Is the Only Self, by Elisa Gabbert" rel="external" target="_blank">Continue reading</a> →

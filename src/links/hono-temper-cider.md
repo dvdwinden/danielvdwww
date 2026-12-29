@@ -18,6 +18,6 @@ description: "Hono designed flipbook-like cider labels for Temper that replay th
   </figcaption>
 </figure>
 
-I’ve [written about Temper before](/links/temper-studio/ "Temper Studio"); they’re a sports brand for tennis objects and experiences, and their visual language stood out to me from the start. Strong typography, eye-catching photography. [_It’s Nice That_]({{ external_url }} "{{ title }}") featured their one-off collaboration with [Hono](https://www.hono.at/?ref=daniel.pizza "Hono"), who designed flipbook-like labels for their cider that represent a rally between Federer and Nadal at Wimbledon in 2008 (are you still with me?).
+I’ve [written about Temper before](/links/temper-studio/ "Temper Studio"); they’re a&nbsp;sports brand for tennis objects and experiences, and their visual language stood out to me from the start. Strong typography, eye-catching photography. [_It’s Nice That_]({{ external_url }} "{{ title }}") featured their one-off collaboration with [Hono](https://www.hono.at/?ref=daniel.pizza "Hono"), who designed flipbook-like labels for their cider that represent a rally between Federer and Nadal at&nbsp;Wimbledon in 2008 (are you still with me?).
 
-Each of the 60 hand-numbered bottles carries one frame of the final four seconds, and the ball is punched out of the label. They were printed by a Risograph studio in Munich and finished by hand. Lovely attention to detail.
+Each of the 60 hand-numbered bottles carries one frame of the final four seconds, and the ball is punched out of&nbsp;the label. They were printed by a Risograph studio in&nbsp;Munich and finished by hand. Lovely attention to detail.

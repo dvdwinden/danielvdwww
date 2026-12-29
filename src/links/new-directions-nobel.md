@@ -16,8 +16,8 @@ image:
 <figure>
   {% retinaImage "src/assets/links/new-directions-nobel.jpg", "Declan Spring, Mieke Chew and Barbara Epler of New Directions, standing in a doorway of their book-stacked office" %}
   <figcaption class="pl-8 sm:pl-0 font-sans tracking-wide">
-    Declan Spring, Mieke Chew and Barbara Epler of New Directions. Photo by Vincent Alban for <em>The New York Times</em>
+    Declan Spring, Mieke Chew and Barbara Epler of New Directions. Photo by Vincent&nbsp;Alban for <em>The New York Times</em>
   </figcaption>
 </figure>
 
-In light of [Anne Carson](/links/anne-carson-life-is-not-fair/ "Anne Carson: Life is Not Fair") winning the Nobel Prize for Literature (so very much deserved), I was hoping for profiles to hit the internet and found this one, on _New Directions_, Carson’s publisher. They keep winning Nobels (much like [Fitzcarraldo](/links/fitzcarraldo/ "How a Tiny British Publisher Became the Home of Nobel Laureates")).
+In light of [Anne Carson](/links/anne-carson-life-is-not-fair/ "Anne Carson: Life is Not Fair") winning the Nobel Prize for&nbsp;Literature (so very much deserved), I was hoping for profiles to hit the internet and found this one, on _New Directions_, Carson’s publisher. They keep winning Nobels (much like [Fitzcarraldo](/links/fitzcarraldo/ "How a Tiny British Publisher Became the Home of Nobel Laureates")).

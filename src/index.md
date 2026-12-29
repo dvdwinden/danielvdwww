@@ -9,9 +9,9 @@ bodyClass: bg-blue
 
 <h1 class="home-subtitle mt-0 text-black dark:text-white">Designer, writer, reader.</h1>
 
-<span class="callout">I care about the story as much as the typography it’s set in.</span>
+<span class="callout">I care about the story as much as the&nbsp;typography it’s set in.</span>
 
-For over a decade I’ve worked on digital products, websites and web apps: software for energy retailers, furniture makers, financial institutions and robotics companies. For journalists, designers and consumers. I’m as comfortable putting together a briefing as I am polishing an interaction; I can do the work, or build and lead the team, as I have <a href="#resume" title="Jump to my resumé">for years</a>.
+For over a decade I’ve worked on digital products, websites and web apps: software for energy retailers, furniture makers, financial institutions and robotics companies. For journalists, designers and consumers. I’m as comfortable putting together a briefing as I am polishing an interaction; I can do the&nbsp;work, or build and lead the team, as I have <a href="#resume" title="Jump to my resumé">for years</a>.
 
   {# Contact card, parked for now. Uncomment to bring it back. #}
   {# {% include "contact-card.njk" %} #}
@@ -76,7 +76,7 @@ For over a decade I’ve worked on digital products, websites and web apps: soft
         </video>
       </div>
     </div>
-    <figcaption>Outtakes from the Enode rebrand, in collaboration with <a href="https://oker.com?ref=daniel.pizza" title="Studio Oker" rel="external" target="_blank">Studio Oker</a></figcaption>
+    <figcaption>Outtakes from the Enode rebrand, in collaboration with&nbsp;<a href="https://oker.com?ref=daniel.pizza" title="Studio Oker" rel="external" target="_blank">Studio Oker</a></figcaption>
   </figure>
 </div>
 
@@ -84,7 +84,7 @@ For over a decade I’ve worked on digital products, websites and web apps: soft
 
 <section class="introduction">
 
-This year I led [Enode](https://enode.com?ref=daniel.pizza "Enode")’s rebrand: giving shape to how the company looks and sounds, and designing and building its new website from scratch. Now, as Head of Design, I get to carry that into the product.
+This year I led [Enode](https://enode.com?ref=daniel.pizza "Enode")’s rebrand: giving shape to&nbsp;how the company looks and sounds, and designing and building its new website from scratch. Now, as Head of&nbsp;Design, I&nbsp;get to carry that into the product.
 
 {% bookmark
   url="https://enode.com?ref=daniel.pizza",
@@ -95,7 +95,7 @@ This year I led [Enode](https://enode.com?ref=daniel.pizza "Enode")’s rebrand:
   label="Enode"
 %}
 
-_Before Enode I designed publishing tools at [Ghost](https://ghost.org?ref=daniel.pizza "Ghost"), and spent nine years at <a href="https://bakkenbaeck.com?ref=daniel.pizza" title="Bakken &amp; Bæck" rel="nofollow" target="_blank">Bakken & Bæck</a>—the last four as Partner and <span class="smallcaps">CDO</span>, moulding the company into what it (hopefully still) is today._
+_Before Enode I designed publishing tools at [Ghost](https://ghost.org?ref=daniel.pizza "Ghost"), and spent nine years at <a href="https://bakkenbaeck.com?ref=daniel.pizza" title="Bakken &amp; Bæck" rel="nofollow" target="_blank">Bakken & Bæck</a>—the last four as Partner and <span class="smallcaps">CDO</span>, moulding the&nbsp;company into what it (hopefully still) is today._
 
 </section>
 
@@ -103,7 +103,7 @@ _Before Enode I designed publishing tools at [Ghost](https://ghost.org?ref=danie
 
 <h2 class="section-title">Trema</h2>
 
-Outside of my day job I write [Trema](https://www.trema.website?ref=daniel.pizza "Trema, my monthly newsletter about books"), a monthly newsletter about the books I loved reading. Through short posts, I recommend fiction and non-fiction for casual and voracious readers.
+Outside of my day job I write [Trema](https://www.trema.website?ref=daniel.pizza "Trema, my monthly newsletter about books"), a&nbsp;monthly newsletter about the books I&nbsp;loved reading. Through short posts, I&nbsp;recommend fiction and non-fiction for casual and voracious readers.
 
 <ul class="trema-list not-prose">
 {%- for post in collections.newsletter.slice(0, 3) %}
@@ -146,7 +146,7 @@ Each launch was accompanied by live readings, each issue printed in a limited ru
 
 <h2 class="section-title">NoGood art book</h2>
 
-In 2026 I wrote and edited the NoGood art book, taking Thomas Rohlfs’ musings about his life and work, and turning them into a cohesive whole. A gentle introduction to his moniker through a foreword and a few chapters covering how it came to be, why it’s the perfect place for him to experiment and grow his practice, and where it might be headed next.
+In 2026 I wrote and edited the NoGood art book, taking Thomas Rohlfs’ musings about his life and work, and turning them into a&nbsp;cohesive whole. A gentle introduction to his moniker through a foreword and a few chapters covering how it came to be, why it’s the perfect place for him to experiment and grow his practice, and where it might be headed next.
 
 </div>
 
@@ -165,7 +165,7 @@ In 2026 I wrote and edited the NoGood art book, taking Thomas Rohlfs’ musings 
 
 <div class="w-full max-w-lg ml-auto prose prose-lg font-serif dark:prose-invert">
 
-I enjoyed our collaboration very much, and wrote a few words about it in my journal. I look forward to taking on more, similar work—writing, editing, or both.
+I enjoyed our collaboration very much, and wrote a&nbsp;few words about it in my journal. I&nbsp;look forward to taking on more, similar work—writing, editing, or both.
 
 {% bookmark
   url="/journal/nogood-book/",

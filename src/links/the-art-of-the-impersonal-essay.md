@@ -14,10 +14,10 @@ external_url: https://www.newyorker.com/magazine/2025/09/29/the-art-of-the-imper
   </figcaption>
 </figure>
 
-Zadie Smith, [on essay writing](https://www.newyorker.com/magazine/2025/09/29/the-art-of-the-impersonal-essay?ref=daniel.pizza) for _The New Yorker_, making it sound easy (paywalled once more, I apologise). In-between the lines, her most puzzling admission, for me:
+Zadie Smith, [on essay writing](https://www.newyorker.com/magazine/2025/09/29/the-art-of-the-impersonal-essay?ref=daniel.pizza) for _The&nbsp;New Yorker_, making it sound easy (paywalled once more, I apologise). In-between the lines, her most puzzling admission, for me:
 
-> (I still write the opening and last lines of an essay first.)
+> (I still write the opening and last lines of an&nbsp;essay first.)
 
-Fascinating. The meandering form of an essay is difficult enough to master, let alone knowing where you’ll end it before you commence.
+Fascinating. The meandering form of an&nbsp;essay is difficult enough to&nbsp;master, let alone knowing where you’ll end it before you commence.
 
 “Bob’s your uncle”.

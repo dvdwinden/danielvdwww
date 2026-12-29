@@ -22,6 +22,6 @@ description: "Architectural Digest visits the George Nakashima Woodworkers’ wo
   </iframe>
 </div>
 
-[_Architectural Digest_]({{ external_url }} "{{ title }}") visited the workshop and private wood collection of [George Nakashima Woodworkers](https://www.nakashimawoodworkers.com/?ref=daniel.pizza "George Nakashima Woodworkers"). In its barns, they’ve stored types of wood that are near-impossible to source today: East Indian rosewood, Persian walnut, and many more.
+[_Architectural Digest_]({{ external_url }} "{{ title }}") visited the workshop and private wood collection of [George Nakashima Woodworkers](https://www.nakashimawoodworkers.com/?ref=daniel.pizza "George Nakashima Woodworkers"). In its&nbsp;barns, they’ve stored types of wood that are near-impossible to source today: East Indian rosewood, Persian walnut, and many more.
 
-Beautiful to see the care and respect they have for the trees they fell and craft into furniture or art pieces.
+Beautiful to see the care and respect they have for the&nbsp;trees they fell and craft into furniture or art&nbsp;pieces.

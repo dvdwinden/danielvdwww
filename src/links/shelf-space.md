@@ -11,6 +11,6 @@ bodyClass: bg-green
 
 {% retinaImage "src/assets/links/shelf-space.avif", "Photo: Ana Skobe" %}
 
-For the 100th post on [Frontier Magazine](https://magazine.frontier.is/?ref=daniel.pizza "Frontier Magazine homepage"), Brian Sholis—self-proclaimed library devotee—indulges in sharing recently built libraries around the world.
+For the 100th post on [Frontier Magazine](https://magazine.frontier.is/?ref=daniel.pizza "Frontier Magazine homepage"), Brian&nbsp;Sholis—self-proclaimed library devotee—indulges in sharing recently built libraries around the world.
 
 Congratulations on 100 posts, Brian!

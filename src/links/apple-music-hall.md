@@ -13,7 +13,7 @@ description: Apple built a 600-capacity venue inside Battersea Power Station, wh
   {% retinaImage "src/assets/links/apple-music-hall01.avif", "Battersea Power Station seen from across the Thames, its four white chimneys against a cloudy sky" %}
 </figure>
 
-Apple opened a 600-capacity venue inside Battersea Power Station yesterday. The room borrows from the power station it sits in—heritage brickwork, fluted arches, bronze balconies. In an age where concert venues are usually not much more than a black box with a logo over its door, this looks beautifully done.
+Apple opened a 600-capacity venue inside Battersea Power&nbsp;Station yesterday. The room borrows from the power station it sits in—heritage brickwork, fluted arches, bronze balconies. In an&nbsp;age where concert venues are usually not much more than a&nbsp;black box with a&nbsp;logo over&nbsp;its door, this looks beautifully done.
 
 <figure>
   {% retinaImage "src/assets/links/apple-music-hall02.avif", "The hall seen from the side, with bronze balconies cantilevered over the floor" %}
@@ -28,6 +28,6 @@ Apple opened a 600-capacity venue inside Battersea Power Station yesterday. The 
   </figcaption>
 </figure>
 
-There are two mix studios, a 48-speaker spatial system around the audience, and sixteen-odd hardwired cameras feeding a broadcast control room. An artist can play one intimate show and leave with a finished Spatial Audio recording, a broadcast mix and multicamera video.
+There are two mix studios, a 48-speaker spatial system around the audience, and sixteen-odd hardwired cameras feeding a&nbsp;broadcast control room. An artist can play one intimate show and leave with a&nbsp;finished Spatial Audio recording, a&nbsp;broadcast mix and multicamera video.
 
-Very clever, and a very expensive way of funneling listeners to an Apple Music subscription. (I guess this explains the push notification I received for a new two-month trial.)
+Very clever, and a very expensive way of funneling listeners to an Apple Music subscription. (I guess this explains the push notification I&nbsp;received for a new two-month trial.)

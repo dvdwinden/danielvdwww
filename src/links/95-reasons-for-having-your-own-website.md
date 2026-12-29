@@ -10,4 +10,4 @@ bodyClass: bg-green
 
 My favourites? [Too many](https://bellkiosk.website/blog/reasons-to-website.html?reason=28?ref=daniel.pizza). 
 
-Related reading from 2018, Laurel Schwulst’s [“My website is a shifting house next to a river of knowledge. What could yours be?”](https://thecreativeindependent.com/essays/laurel-schwulst-my-website-is-a-shifting-house-next-to-a-river-of-knowledge-what-could-yours-be/?ref=daniel.pizza).
+Related reading from 2018, Laurel Schwulst’s [“My website is a shifting house next to a river of knowledge. What could yours&nbsp;be?”](https://thecreativeindependent.com/essays/laurel-schwulst-my-website-is-a-shifting-house-next-to-a-river-of-knowledge-what-could-yours-be/?ref=daniel.pizza).

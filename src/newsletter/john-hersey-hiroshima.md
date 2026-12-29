@@ -10,4 +10,4 @@ image:
   title: "John Hersey – Hiroshima (1946)"
 ---
 
-_‘In referring to those who went through the Hiroshima and Nagasaki bombings, the Japanese tended to shy away from the term “survivors”, because in its focus on being alive it might suggest some slight to the sacred dead. The class of people to which Nakamura-san belonged came, therefore, to be called by a more neutral name, “hibakusha”—literally, “explosion-affected persons.”’_ <a href="{{ external_url }}" title="Read my recommendation for Hiroshima by John Hersey" rel="external" target="_blank">Continue reading</a> →
+_‘In referring to those who went through the&nbsp;Hiroshima and Nagasaki bombings, the Japanese tended to shy away from the term “survivors”, because in its focus on being alive it might suggest some slight to the sacred dead. The&nbsp;class of people to which Nakamura-san belonged came, therefore, to be called by&nbsp;a more neutral name, “hibakusha”—literally, “explosion-affected persons.”’_ <a href="{{ external_url }}" title="Read my recommendation for Hiroshima by John Hersey" rel="external" target="_blank">Continue reading</a> →

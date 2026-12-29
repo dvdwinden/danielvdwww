@@ -20,7 +20,7 @@ image:
 
 It’s strange to have this much time, I thought, as I sat down to write this morning. 
 
-I’m writing this journal entry at night, on the first day of a weeklong residency at [_Camp_](https://www.campfr.com/residencies?ref=daniel.pizza "Camp Residencies"). _Camp_ is set up as a place to “think, write, and create” and located in [Aulus-les-Bains](https://en.wikipedia.org/wiki/Aulus-les-Bains), a remote village in the Pyrenees—the last village before the frontier. On the other side of the mountains, Spain awaits.
+I’m writing this journal entry at night, on&nbsp;the first day of a&nbsp;weeklong residency at&nbsp;[_Camp_](https://www.campfr.com/residencies?ref=daniel.pizza "Camp Residencies"). _Camp_ is set up as a place to&nbsp;“think, write, and create” and located in [Aulus-les-Bains](https://en.wikipedia.org/wiki/Aulus-les-Bains), a remote village in the&nbsp;Pyrenees—the last village before the frontier. On&nbsp;the&nbsp;other side of the mountains, Spain awaits.
 
 <figure class="w-full">
   <video autoplay loop muted playsinline class="w-full" preload="auto">
@@ -30,18 +30,18 @@ I’m writing this journal entry at night, on the first day of a weeklong reside
     <figcaption class="pl-8 sm:pl-0">As seen from my window, in Aulus-les-Bains</figcaption>
 </figure>
 
-There’s a group of nine, maybe ten of us here—I haven’t counted—and most are musicians. _Camp_ comes with plenty of instruments and recording equipment, and they often host music-related workshops, so it seems to be a popular destination for the musically inclined. Arriving here yesterday evening, after a beautiful two-hour drive from Toulouse, I enjoyed sharing a nice meal with likeminded people, all here to make things over the course of one or two weeks. 
+There’s a group of nine, maybe ten of us here—I haven’t counted—and most are musicians. _Camp_ comes with plenty of instruments and recording equipment, and they often host music-related workshops, so it seems to be a popular destination for&nbsp;the musically inclined. Arriving here yesterday evening, after a&nbsp;beautiful two-hour drive from Toulouse, I enjoyed sharing a nice meal with likeminded people, all here to make things over the course of one or two weeks. 
 
-This morning I sat down at my desk and started writing. I had a half-formed idea in my head for an essay about time (or my anxieties surrounding it), which kept bubbling up over the last few weeks, and I just got stuck in. I wrote 1.400 words in the morning, then a few more in the afternoon, and edited 1.600 or so to a state that I felt satisfied with. My goal was to write 800 _good words_ a day, so I’m off to a decent start. Let’s see how it reads tomorrow.
+This morning I sat down at my desk and started writing. I&nbsp;had a half-formed idea in my head for&nbsp;an essay about time (or my anxieties surrounding it), which kept bubbling up over the last few weeks, and I just got stuck in. I wrote 1.400 words in the morning, then a few more in the afternoon, and edited 1.600 or so to a state that I felt satisfied with. My goal was to write 800 _good words_ a day, so I’m off to a decent start. Let’s see how it reads tomorrow.
 
 <figure class="w-full">
     {% retinaImage "src/assets/journal/lenticularis.JPG", "A Lenticularis cloud" %}
-    <figcaption class="pl-8 sm:pl-0">A Lenticularis cloud hanging over the mountains (my thanks to <a href="https://www.instagram.com/joost.boelhouwer/?hl=en" title="Joost Boelhouwer on Instagram">Joost</a>, for very rapidly clarifying every cloud I send him)</figcaption>
+    <figcaption class="pl-8 sm:pl-0">A Lenticularis cloud hanging over the mountains (my thanks to&nbsp;<a href="https://www.instagram.com/joost.boelhouwer/?hl=en" title="Joost Boelhouwer on Instagram">Joost</a>, for very rapidly clarifying every cloud I&nbsp;send him)</figcaption>
   </figure>
 
-Outside is warmer than inside, but the temperatures will drop dramatically later in the week. A warm wind blew through the village when Thom took us on a little tour today, explaining Aulus-les-Bains’ history of thermal spas, showing us its grotto, and sharing with us the part the village played in WWII. 
+Outside is warmer than inside, but the temperatures will drop dramatically later in the week. A warm wind blew through the village when Thom took us on a little tour today, explaining Aulus-les-Bains’ history of thermal spas, showing us its grotto, and sharing with us the&nbsp;part the village played in WWII. 
 
-Tonight I’ll read, if I don’t fall asleep early. I brought along a nice stack of books: 
+Tonight I’ll read, if I don’t fall asleep early. I&nbsp;brought along a&nbsp;nice stack of books: 
 - [Tremor](https://en.wikipedia.org/wiki/Tremor_(Cole_novel)) (Teju Cole)
 - [Bird by Bird](https://www.trema.website/anne-lamott-bird-by-bird/?ref=daniel.pizza "My recommendation of Bird by Bird") (Anne Lamott) 
 - [Time Travel](https://en.wikipedia.org/wiki/Time_Travel:_A_History) (James Gleick) 
@@ -52,6 +52,6 @@ Plenty to choose from.
 
 Tomorrow I’ll hike, weather permitting. 
 
-_This was part I in a series of posts on my time at the Camp residency in Aulus-les-Bains. Continue reading the next post ([II](/journal/camp-day-two))._
+_This was part I in a series of posts on my&nbsp;time at the Camp residency in Aulus-les-Bains. Continue reading the next post ([II](/journal/camp-day-two))._
 
 </div>

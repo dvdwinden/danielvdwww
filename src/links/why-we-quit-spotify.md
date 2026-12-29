@@ -13,6 +13,6 @@ bodyClass: bg-green
 
 I’ve long been on the fence about Spotify. The platform has become ever more convoluted, its business decisions increasingly indefensible. From a design and user friendliness point of view, there’s an exorbitant amount of friction, too. 
 
-It seems to me there’s a great big gap in the market that a forward-thinking, music-loving organisation could step into. Think... the 2025 version of [Rdio](https://en.wikipedia.org/wiki/Rdio?ref=daniel.pizza "Rdio on Wikipedia")?
+It seems to me there’s a great big gap in&nbsp;the&nbsp;market that a&nbsp;forward-thinking, music-loving organisation could step into. Think... the&nbsp;2025 version of [Rdio](https://en.wikipedia.org/wiki/Rdio?ref=daniel.pizza "Rdio on Wikipedia")?
 
 
