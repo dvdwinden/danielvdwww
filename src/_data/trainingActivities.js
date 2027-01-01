@@ -51,6 +51,28 @@ function duration(activity) {
 const iso = (d) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
+// intervals.icu marks a free account dormant after about 90 days without a
+// login, and stops importing from COROS until the next one. The API goes on
+// answering 200 with the old activities, so nothing else here would notice.
+// Only ever a warning: the graph is stale, not broken.
+async function warnIfDormant(athleteId, auth) {
+  try {
+    const { data } = await axios.get(`https://intervals.icu/api/v1/athlete/${athleteId}`, {
+      auth,
+      timeout: 10000
+    });
+    if (data?.status !== 'DORMANT') return;
+
+    const message =
+      'intervals.icu account is dormant, so new COROS activities are not being imported. ' +
+      'Log in to intervals.icu, then Settings → Connections → COROS → Download old data.';
+    // The ::warning:: form puts it on the run’s summary page in GitHub Actions.
+    console.warn(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `⚠️  ${message}`);
+  } catch (error) {
+    console.warn('⚠️  Could not check the intervals.icu account status:', error.message);
+  }
+}
+
 // intervals.icu pulls completed activities from COROS, so the watch stays the
 // source of truth and the build only ever talks to one API. The key is read at
 // build time and never reaches the browser — see narrow.njk, which dumps the
@@ -76,17 +98,21 @@ module.exports = async function () {
     const oldest = new Date();
     oldest.setFullYear(oldest.getFullYear() - 1);
 
+    // Basic auth with the literal username "API_KEY"; the key is the password.
+    const auth = { username: 'API_KEY', password: apiKey };
+
     const response = await axios.get(
       `https://intervals.icu/api/v1/athlete/${athleteId}/activities`,
       {
         params: { oldest: iso(oldest), newest: iso(newest) },
-        // Basic auth with the literal username "API_KEY"; the key is the password.
-        auth: { username: 'API_KEY', password: apiKey },
+        auth,
         timeout: 30000
       }
     );
 
     const activities = Array.isArray(response.data) ? response.data : [];
+
+    await warnIfDormant(athleteId, auth);
 
     // Every sport counts, not just running — tennis is most of the summer. Only
     // days with something on them are kept; the renderer treats a missing date
