@@ -219,7 +219,41 @@ async function buildJournal() {
   await compose(layers, '#e8e6e0', path.join(ROOT, 'src/assets/share-journal.png'));
 }
 
+// ---------------------------------------------------------------------------
+// Year in music: the covers of a post's albums, two rows of five, in the order
+// the post lists them, on the page's stone.
+// ---------------------------------------------------------------------------
+
+async function buildMusic(slug) {
+  const src = fs.readFileSync(path.join(ROOT, `src/journal/${slug}.md`), 'utf8');
+  const files = [...src.matchAll(/retinaImage "(src\/assets\/journal\/[^"]+)"/g)]
+    .map((m) => resolveImage(path.join(ROOT, m[1])));
+
+  const cols = 5;
+  const rows = 2;
+  const margin = 60;
+  const gutter = 30;
+  if (files.length !== cols * rows) throw new Error(`${slug}: expected ${cols * rows} covers, found ${files.length}`);
+
+  // Square tiles, centred: the covers are never cropped to fill the canvas.
+  const tile = Math.floor((W - margin * 2 - gutter * (cols - 1)) / cols);
+  const top = Math.round((H - tile * rows - gutter * (rows - 1)) / 2);
+  const layers = await Promise.all(files.map(async (file, i) => ({
+    input: await sharp(file).resize(tile, tile, { fit: 'cover', kernel: 'lanczos3' }).toBuffer(),
+    left: margin + (i % cols) * (tile + gutter),
+    top: top + Math.floor(i / cols) * (tile + gutter),
+  })));
+  await compose(layers, '#e8e6e0', path.join(ROOT, `src/assets/share-${slug}.png`));
+}
+
 (async () => {
+  // A year-in-music post on its own: node scripts/build-share-images.js 2026-in-music
+  const slug = process.argv[2];
+  if (slug) {
+    await buildMusic(slug);
+    console.log(`Wrote src/assets/share-${slug}.png`);
+    return;
+  }
   await buildLibrary();
   await buildNewsletter();
   await buildJournal();

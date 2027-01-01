@@ -307,6 +307,11 @@ the PNGs. The Journal one lists its images by hand in the script. A cover
 whose thumbprint nearly matches one already placed is passed over, so a run
 of one publisher's series doesn't fill the grid.
 
+A year-in-music post gets its share image from the same script: `node
+scripts/build-share-images.js 2026-in-music` reads the ten album covers from the
+post, in its order, and writes `assets/share-<slug>.png`. Run it again after
+reordering the albums.
+
 The `share-*` images are in `HIGH_QUALITY_WEBP_PATHS`, so the pipeline keeps a
 full-size 2400px rendition, and `share-image.njk` points the tags at that one
 for them.
